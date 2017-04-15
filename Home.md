@@ -1,2 +1,2 @@
-* [hangouts requests](https://docs.google.com/spreadsheets/d/1k6Dv9IIt9vfTLSk6vglOcAhR65lErXZdSu2XNjGIrCI/edit?usp=sharing)
+* [Идеи для встреч](https://docs.google.com/spreadsheets/d/1k6Dv9IIt9vfTLSk6vglOcAhR65lErXZdSu2XNjGIrCI/edit?usp=sharing)
 * [Руководство организатора](https://github.com/devops-ru/hangops_ru/wiki/%D0%A0%D1%83%D0%BA%D0%BE%D0%B2%D0%BE%D0%B4%D1%81%D1%82%D0%B2%D0%BE-%D0%BE%D1%80%D0%B3%D0%B0%D0%BD%D0%B8%D0%B7%D0%B0%D1%82%D0%BE%D1%80%D0%B0)
