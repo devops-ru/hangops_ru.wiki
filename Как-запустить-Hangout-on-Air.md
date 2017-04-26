@@ -14,3 +14,5 @@
 * В advanced settings в настройках встречи можно выставить Video Language - Russian
 
 * Ссылку для зрителей можно получить, перейдя по View on Watch Page
+
+* Запускать встречу можно будет по кнопке Start Hangouts On Air со страницы https://www.youtube.com/my_live_events
