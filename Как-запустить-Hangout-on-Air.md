@@ -16,3 +16,6 @@
 * Ссылку для зрителей можно получить, перейдя по View on Watch Page
 
 * Запускать встречу можно будет по кнопке Start Hangouts On Air со страницы https://www.youtube.com/my_live_events
+
+* Ссылку для подключения к встрече можно получить после запуска в Hangout по кнопке
+![https://yadi.sk/i/X8vx4dud3HQhuU](https://4.downloader.disk.yandex.ru/preview/218ace54d501496cd67bc90b73e5d3ad1f309320b5f52c8f6ccdc3c3772357ac/inf/7cVogPvzPwAwzj6_stdUEWq7GC0-hajOGHJVeDSNu1mPTlJrhdQf8pYDMOkjzSYBZedSZIfzMQ5mpIT0lwxtgQ%3D%3D?uid=0&filename=2017-04-27_15-43-21.png&disposition=inline&hash=&limit=0&content_type=image%2Fpng&tknv=v2&size=XXL&crop=0)
